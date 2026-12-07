@@ -139,7 +139,6 @@ public class Main {
 		
 		
 		//switch
-		
 		switch (edad) {
 			case 1:
 				System.out.println("No es mayor de edad");
@@ -151,7 +150,6 @@ public class Main {
 				System.out.println("No es mayor de edad");
 				break;
 
-			
 				// ......		
 			case 18: 
 				System.out.println("No es mayor de edad");
@@ -160,7 +158,33 @@ public class Main {
 				System.out.println("Es mayor de edad");
 		}
 		// ....
+		REST: REPRESENTATIONAL ESQEMA STATE TRANSFER
+		//Estructuras REPETITIVAS
 		
+		//while: La condicion se evalua antes de ejecutar el codigo
+		
+		int contador = 9;
+		
+		while(contador < 9) {
+			System.out.println("El contador while esta en " + contador);
+			contador++;  // --> contador = contador + 1;
+		}
+		
+				
+		//do While: Primero ejecuta el codigo, luego pregunta si tiene que repedir. 
+		//Es decir se garantiza que al menos 1 vez se ejecute el codigo.
+		do {
+			System.out.println("El contador en el Do while esta en " + contador);
+			contador++;  // --> contador = contador + 1;
+		} while(contador < 9);   //
+		
+		
+		//FOR: Es para cuando sabes cuantas veces vas a ITERAR
+		
+		for (int i = 0; i < 100 ; i++) {
+			System.out.println("El contador en el Do while esta en " + i);		
+		}
+
 		
 	}
 }
